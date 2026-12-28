@@ -1,0 +1,361 @@
+{
+  "@@locale": "th",
+  "appName": "Proof.",
+  "tagline": "วางแผน พิสูจน์ ทำได้จริง",
+  "todayHeadline": "พิสูจน์วันนี้\nแล้วอัปเลเวล ✌️",
+
+  "navToday": "วันนี้",
+  "navGallery": "แกลเลอรี",
+  "navGoals": "เป้าหมาย",
+  "navStats": "สถิติ",
+
+  "langEn": "EN",
+  "langTh": "ไทย",
+  "language": "ภาษา",
+  "languageEnglish": "English",
+  "languageThai": "ไทย",
+
+  "welcomeSubtitle": "แพลนเนอร์ที่นับเฉพาะสิ่งที่คุณลงมือทำและพิสูจน์ได้จริง",
+  "emailLabel": "อีเมล",
+  "emailHint": "you@example.com",
+  "emailInvalid": "กรุณากรอกอีเมลให้ถูกต้อง",
+  "sendCode": "ส่งรหัสยืนยัน",
+  "sendingCode": "กำลังส่ง…",
+  "continueWithGoogle": "ดำเนินการต่อด้วย Google",
+  "otpTitle": "ตรวจสอบอีเมลของคุณ",
+  "otpSubtitle": "เราส่งรหัสยืนยันไปที่ {email} แล้ว",
+  "@otpSubtitle": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "otpLabel": "รหัสยืนยัน",
+  "otpHint": "กรอกรหัส 6–8 หลัก",
+  "otpInvalid": "กรุณากรอกรหัสตัวเลขจากอีเมล",
+  "verifyCode": "ยืนยันและเข้าใช้งาน",
+  "verifyingCode": "กำลังตรวจสอบ…",
+  "resendCode": "ส่งรหัสอีกครั้ง",
+  "resendIn": "ส่งอีกครั้งใน {seconds} วิ",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "changeEmail": "ใช้อีเมลอื่น",
+  "authErrorGeneric": "เข้าสู่ระบบไม่สำเร็จ กรุณาลองใหม่",
+  "authErrorInvalidOtp": "รหัสไม่ถูกต้องหรือหมดอายุ กรุณาลองใหม่",
+  "authErrorRateLimit": "ลองบ่อยเกินไป กรุณารอสักครู่",
+  "legalAgreementPrefix": "การดำเนินการต่อถือว่าคุณยอมรับ ",
+  "legalAnd": " และ ",
+  "privacyPolicy": "นโยบายความเป็นส่วนตัว",
+  "termsOfService": "ข้อกำหนดการใช้งาน",
+
+  "onboardingTitle": "ตั้งค่าเบื้องต้น",
+  "onboardingSubtitle": "ใช้เวลา 10 วินาที แล้วเริ่มพิสูจน์ภารกิจแรกกันเลย",
+  "displayNameLabel": "ให้เราเรียกคุณว่าอะไรดี?",
+  "displayNameHint": "ชื่อของคุณ",
+  "displayNameRequired": "กรุณากรอกชื่อ",
+  "timezoneLabel": "เขตเวลา",
+  "startProving": "เริ่มใช้งาน",
+  "saving": "กำลังบันทึก…",
+
+  "streakDays": "ต่อเนื่อง {count} วัน",
+  "@streakDays": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "disciplineLabel": "วินัย",
+  "levelLabel": "เลเวล {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {"type": "int"}
+    }
+  },
+  "xpLabel": "{xp} XP",
+  "@xpLabel": {
+    "placeholders": {
+      "xp": {"type": "int"}
+    }
+  },
+  "xpGain": "+{xp} XP",
+  "@xpGain": {
+    "placeholders": {
+      "xp": {"type": "int"}
+    }
+  },
+  "pendingBanner": "มี {count} ภารกิจที่รอการพิสูจน์วันนี้",
+  "@pendingBanner": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "allDoneBanner": "พิสูจน์ครบทุกภารกิจวันนี้แล้ว เยี่ยมมาก!",
+  "todayTasks": "ภารกิจวันนี้",
+  "allAreas": "ทั้งหมด",
+  "areaHealth": "สุขภาพ",
+  "areaMind": "จิตใจ",
+  "areaCareer": "การงาน",
+  "areaSocial": "สังคม",
+  "areaFinance": "การเงิน",
+
+  "proofSelf": "ติ๊กเอง",
+  "proofPhoto": "ถ่ายรูป",
+  "proofAiPhoto": "รูป + AI",
+  "proofLocation": "เช็กอินสถานที่",
+  "proofCombo": "AI + สถานที่",
+  "proofTimer": "จับเวลาโฟกัส",
+  "proofReflection": "เขียนสรุป",
+
+  "tierSelf": "ติ๊กเอง",
+  "tierVerified": "ยืนยันแล้ว",
+  "tierAiVerified": "AI ยืนยันแล้ว",
+  "tierGold": "ระดับทอง",
+  "provenStamp": "พิสูจน์แล้ว",
+
+  "proveIt": "พิสูจน์เลย",
+  "emptyTodayTitle": "ยังไม่มีภารกิจวันนี้",
+  "emptyTodaySubtitle": "กดปุ่ม + เพื่อเพิ่มสิ่งที่อยากพิสูจน์",
+  "addFirstTask": "เพิ่มภารกิจแรก",
+  "loadError": "เกิดข้อผิดพลาด ดึงลงเพื่อลองใหม่",
+  "retry": "ลองใหม่",
+  "cancel": "ยกเลิก",
+  "save": "บันทึก",
+  "delete": "ลบ",
+  "archive": "เก็บเข้ากรุ",
+  "edit": "แก้ไข",
+  "done": "เสร็จ",
+  "close": "ปิด",
+  "confirm": "ยืนยัน",
+  "ok": "ตกลง",
+
+  "newTask": "เพิ่มภารกิจ",
+  "editTask": "แก้ไขภารกิจ",
+  "taskTitleLabel": "จะทำอะไร?",
+  "taskTitleHint": "เช่น ออกกำลังกาย, อ่านหนังสือ 20 หน้า",
+  "taskTitleRequired": "กรุณากรอกชื่อภารกิจ",
+  "taskNotesLabel": "หมายเหตุ (ไม่บังคับ)",
+  "taskNotesHint": "ช่วยให้ AI ตรวจได้แม่นขึ้น",
+  "lifeAreaLabel": "หมวดหมู่ชีวิต",
+  "proofTypeLabel": "วิธีพิสูจน์",
+  "proofMultiplier": "×{mult} XP",
+  "@proofMultiplier": {
+    "placeholders": {
+      "mult": {"type": "int"}
+    }
+  },
+  "placeLabel": "สถานที่ที่บันทึกไว้",
+  "placeRequired": "กรุณาเลือกสถานที่สำหรับการเช็กอิน",
+  "addPlaceShortcut": "เพิ่มสถานที่ใหม่",
+  "scheduleLabel": "ตารางเวลา",
+  "scheduleOnce": "ครั้งเดียว",
+  "scheduleRepeat": "ทำซ้ำ",
+  "pickDate": "เลือกวันที่",
+  "pickTime": "เวลา (ไม่บังคับ)",
+  "clearTime": "ล้างเวลา",
+  "scheduleRequired": "กรุณาเลือกอย่างน้อย 1 วัน",
+  "focusMinutesLabel": "เวลาโฟกัส (นาที)",
+  "minCharsLabel": "จำนวนตัวอักษรขั้นต่ำ",
+  "goalLabel": "เชื่อมกับเป้าหมาย (ไม่บังคับ)",
+  "noGoal": "ไม่เชื่อมเป้าหมาย",
+  "archiveTaskConfirm": "เก็บภารกิจนี้เข้ากรุ? หลักฐานเก่าจะยังอยู่ในประวัติ",
+
+  "dayMon": "จ",
+  "dayTue": "อ",
+  "dayWed": "พ",
+  "dayThu": "พฤ",
+  "dayFri": "ศ",
+  "daySat": "ส",
+  "daySun": "อา",
+
+  "showMe": "ถ่ายภาพ: {title}",
+  "@showMe": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "capturePhoto": "ถ่ายรูป",
+  "retakePhoto": "ถ่ายใหม่",
+  "usePhoto": "ส่งหลักฐาน",
+  "openCameraFallback": "เปิดกล้อง",
+  "cameraUnavailable": "ไม่สามารถเปิดตัวอย่างกล้องได้ กดปุ่มด้านล่างเพื่อถ่ายรูป",
+  "noGalleryNote": "ใช้กล้องสดเท่านั้น ไม่สามารถเลือกรูปเก่าได้",
+  "verifyingTitle": "กำลังตรวจสอบหลักฐาน…",
+  "verifyingStep1": "อัปโหลดอย่างปลอดภัย…",
+  "verifyingStep2": "ตรวจสอบรูปซ้ำ…",
+  "verifyingStep3": "เทียบกับภารกิจ…",
+  "verifyingStep4": "ตรวจสอบตำแหน่ง…",
+  "rejectedTitle": "ภาพยังไม่ชัดเจนพอ",
+  "tryAgain": "ถ่ายใหม่อีกครั้ง",
+  "markSelfChecked": "ทำเครื่องหมายว่าติ๊กเอง (×1)",
+  "nextTakePhoto": "เช็กอินสำเร็จ! ขั้นต่อไป: ถ่ายรูป",
+  "continueToGallery": "กลับหน้าวันนี้",
+
+  "locChecking": "กำลังหาตำแหน่งของคุณ…",
+  "locAtPlace": "คุณอยู่ที่ {place}",
+  "@locAtPlace": {
+    "placeholders": {
+      "place": {"type": "String"}
+    }
+  },
+  "locDistance": "ห่าง {meters} เมตร",
+  "@locDistance": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locAccuracy": "ความแม่นยำ GPS: ±{meters} ม.",
+  "@locAccuracy": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locRadius": "รัศมีที่กำหนด: {meters} ม.",
+  "@locRadius": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locCheckIn": "เช็กอิน",
+  "locRefresh": "รีเฟรช GPS",
+  "locPermissionDenied": "ไม่ได้รับอนุญาตให้เข้าถึงตำแหน่ง กรุณาเปิดในตั้งค่าเบราว์เซอร์",
+  "locServiceDisabled": "บริการตำแหน่งถูกปิดอยู่",
+  "locTooFar": "คุณอยู่ห่าง {meters} ม. (ต้องอยู่ในระยะ {radius} ม.)",
+  "@locTooFar": {
+    "placeholders": {
+      "meters": {"type": "int"},
+      "radius": {"type": "int"}
+    }
+  },
+  "locLowAccuracy": "สัญญาณ GPS อ่อนเกินไป (±{meters} ม.) ลองขยับใกล้หน้าต่างหรือใช้มือถือ",
+  "@locLowAccuracy": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+
+  "timerInstruction": "อยู่ในหน้านี้จนกว่าเวลาจะหมด",
+  "timerStart": "เริ่มจับเวลา",
+  "timerGiveUp": "ยกเลิกเวลา",
+  "timerLeftApp": "คุณออกจากแอปนานเกินไป รีเซ็ตเวลาแล้ว ลองใหม่อีกครั้ง!",
+  "timerComplete": "โฟกัสครบแล้ว! กำลังส่งหลักฐาน…",
+  "timerMinutes": "{min} นาที",
+  "@timerMinutes": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+
+  "reflectionHint": "เขียนสิ่งที่คุณทำ ได้เรียนรู้ หรือสังเกตเห็น…",
+  "reflectionCount": "{current} / {min} ตัวอักษร",
+  "@reflectionCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "min": {"type": "int"}
+    }
+  },
+  "submitReflection": "ส่งสรุป",
+
+  "selfConfirmTitle": "ยืนยันแบบติ๊กเอง?",
+  "selfConfirmBody": "ภารกิจที่ติ๊กเองจะได้ ×1 XP และไม่นับเพิ่มสตรีคการพิสูจน์",
+  "selfConfirmButton": "เสร็จแล้ว (+10 XP)",
+
+  "errDuplicatePhoto": "รูปนี้เคยใช้พิสูจน์ไปแล้ว กรุณาถ่ายรูปใหม่",
+  "errNotAllowed": "ไม่สามารถพิสูจน์ภารกิจนี้ได้ในตอนนี้",
+  "errAiLimit": "ครบโควตาการตรวจด้วย AI ของวันนี้แล้ว",
+  "errNetwork": "เครือข่ายขัดข้อง ยังไม่ได้ส่งหลักฐาน กดลองใหม่",
+  "errPhotoEncode": "ประมวลผลรูปไม่ได้ กรุณาลองใหม่",
+  "errPlaceInUse": "สถานที่นี้ยังมีภารกิจใช้งานอยู่ กรุณาแก้ไขหรือเก็บเข้ากรุก่อน",
+
+  "galleryTitle": "แกลเลอรีหลักฐาน",
+  "emptyGalleryTitle": "ยังไม่มีรูปหลักฐาน",
+  "emptyGallerySubtitle": "ทุกรูปที่คุณพิสูจน์จะถูกเก็บเป็นไทม์ไลน์ที่นี่",
+  "distanceTag": "ห่างจากสถานที่ {meters} ม.",
+  "@distanceTag": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+
+  "goalsTitle": "เป้าหมาย",
+  "newGoal": "เพิ่มเป้าหมาย",
+  "editGoal": "แก้ไขเป้าหมาย",
+  "goalTitleLabel": "ชื่อเป้าหมาย",
+  "goalTitleHint": "เช่น ออกกำลังกาย 20 ครั้งเดือนนี้",
+  "goalTargetCountLabel": "จำนวนภารกิจเป้าหมาย (ไม่บังคับ)",
+  "goalTargetDateLabel": "วันที่เป้าหมาย (ไม่บังคับ)",
+  "emptyGoalsTitle": "ยังไม่มีเป้าหมาย",
+  "emptyGoalsSubtitle": "เชื่อมภารกิจรายวันเข้ากับเป้าหมายใหญ่ของคุณ",
+  "goalProgress": "พิสูจน์แล้ว {done} / {target}",
+  "@goalProgress": {
+    "placeholders": {
+      "done": {"type": "int"},
+      "target": {"type": "int"}
+    }
+  },
+  "goalProvenCount": "พิสูจน์แล้ว {done} ครั้ง",
+  "@goalProvenCount": {
+    "placeholders": {
+      "done": {"type": "int"}
+    }
+  },
+  "linkedTasks": "ภารกิจที่เชื่อมอยู่",
+  "noLinkedTasks": "ยังไม่มีภารกิจเชื่อมกับเป้าหมายนี้",
+  "archiveGoalConfirm": "เก็บเป้าหมายนี้เข้ากรุ? ภารกิจจะยังคงอยู่",
+
+  "statsTitle": "สถิติ",
+  "thisMonth": "ปฏิทินการพิสูจน์",
+  "last7Days": "7 วันล่าสุด",
+  "xpByArea": "XP ตามหมวดหมู่ (30 วัน)",
+  "bestStreak": "สตรีคสูงสุด",
+  "currentStreak": "สตรีคปัจจุบัน",
+  "freezesLeft": "ตัวช่วยรักษาสตรีค",
+  "totalXp": "XP รวม",
+  "legendProven": "พิสูจน์ครบ",
+  "legendPartial": "บางส่วน",
+  "legendMissed": "ยังไม่พิสูจน์",
+  "legendToday": "วันนี้",
+  "noStatsYet": "พิสูจน์ภารกิจแรกเพื่อดูกราฟเติบโต",
+
+  "placesTitle": "สถานที่ที่บันทึกไว้",
+  "newPlace": "เพิ่มสถานที่",
+  "editPlace": "แก้ไขสถานที่",
+  "placeNameLabel": "ชื่อสถานที่",
+  "placeNameHint": "เช่น ฟิตเนส, ห้องสมุด, ออฟฟิศ",
+  "radiusLabel": "รัศมี: {meters} ม.",
+  "@radiusLabel": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "tapMapHint": "แตะบนแผนที่เพื่อปักหมุด",
+  "useMyLocation": "ใช้ตำแหน่งปัจจุบัน",
+  "emptyPlacesTitle": "ยังไม่มีสถานที่",
+  "emptyPlacesSubtitle": "บันทึกฟิตเนส ห้องสมุด หรือออฟฟิศสำหรับเช็กอิน",
+  "deletePlaceConfirm": "ลบสถานที่นี้หรือไม่?",
+
+  "profileTitle": "โปรไฟล์",
+  "editName": "ชื่อที่แสดง",
+  "settings": "การตั้งค่า",
+  "signOut": "ออกจากระบบ",
+  "signOutConfirm": "ออกจากระบบ Proof. บนอุปกรณ์นี้?",
+  "deleteAccount": "ลบบัญชีและข้อมูลทั้งหมด",
+  "deleteAccountWarning": "การดำเนินการนี้จะลบโปรไฟล์ ภารกิจ หลักฐาน และรูปภาพทั้งหมดอย่างถาวร ไม่สามารถกู้คืนได้",
+  "deleteAccountConfirm2": "แน่ใจจริงๆ หรือไม่?",
+  "deleteForever": "ลบถาวร",
+  "accountDeleted": "ลบบัญชีของคุณเรียบร้อยแล้ว",
+  "versionLabel": "Proof. v1.0",
+
+  "privacyBody": "อัปเดตล่าสุด: ธันวาคม 2569\n\nProof. เคารพความเป็นส่วนตัวของคุณและปฏิบัติตาม พ.ร.บ. คุ้มครองข้อมูลส่วนบุคคล (PDPA)\n\n1. ข้อมูลที่เราเก็บ\n• บัญชีผู้ใช้: อีเมล (สำหรับส่งรหัสเข้าสู่ระบบ) และชื่อที่แสดง\n• ข้อมูลแพลนเนอร์: เป้าหมาย ภารกิจ ตารางเวลา บันทึกสรุป และสถิติ\n• รูปภาพหลักฐาน: เฉพาะรูปที่ถ่ายส่งยืนยัน โดยลบข้อมูล EXIF (เช่น GPS ที่ฝังในรูป) ก่อนอัปโหลด\n• ตำแหน่ง: ตรวจสอบเฉพาะตอนที่คุณกดเช็กอิน ไม่มีการติดตามเบื้องหลัง\n\n2. การจัดเก็บและประมวลผล\n• ฐานข้อมูลและพื้นที่เก็บรูปส่วนตัวจัดเก็บอยู่บน Supabase (ภูมิภาคสิงคโปร์)\n• สำหรับภารกิจตรวจด้วย AI รูปและชื่อภารกิจจะถูกส่งให้ Google Gemini เพื่อตรวจสอบเท่านั้น\n\n3. สิทธิของคุณ\n• คุณสามารถลบบัญชี ภารกิจ และรูปภาพทั้งหมดได้ถาวรจากเมนู โปรไฟล์ → ลบบัญชีและข้อมูลทั้งหมด\n\n4. ติดต่อเรา\nหากมีคำถามด้านข้อมูลส่วนบุคคล ติดต่อ: {email}",
+  "@privacyBody": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "termsBody": "อัปเดตล่าสุด: ธันวาคม 2569\n\n1. การใช้งาน Proof.\nProof. เป็นเครื่องมือวางแผนชีวิตส่วนตัว คุณตกลงใช้งานอย่างถูกกฎหมายและไม่อัปโหลดเนื้อหาที่ผิดกฎหมายหรือละเมิดสิทธิ์ผู้อื่น\n\n2. การตรวจสอบด้วย AI\nระบบ AI ใช้เกณฑ์ผ่อนปรนและอัตโนมัติ ผลลัพธ์อาจมีคลาดเคลื่อนได้บ้าง คุณสามารถถ่ายใหม่หรือเลือกติ๊กเองได้\n\n3. ความแม่นยำของตำแหน่ง\nการเช็กอินขึ้นอยู่กับ GPS และสิทธิ์ของเบราว์เซอร์ เพื่อช่วยสร้างวินัยส่วนตัวเท่านั้น\n\n4. บัญชีผู้ใช้\nคุณสามารถลบบัญชีได้ทุกเมื่อในหน้าโปรไฟล์ เราขอสงวนสิทธิ์ระงับบัญชีที่มีการใช้งานในทางที่ผิด\n\n5. ติดต่อเรา\nมีคำถาม? ติดต่อ: {email}",
+  "@termsBody": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  }
+}

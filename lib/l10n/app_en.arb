@@ -1,0 +1,361 @@
+{
+  "@@locale": "en",
+  "appName": "Proof.",
+  "tagline": "Plan it. Prove it.",
+  "todayHeadline": "Prove Your Day\n& Level Up ✌️",
+
+  "navToday": "Today",
+  "navGallery": "Gallery",
+  "navGoals": "Goals",
+  "navStats": "Stats",
+
+  "langEn": "EN",
+  "langTh": "ไทย",
+  "language": "Language",
+  "languageEnglish": "English",
+  "languageThai": "ไทย (Thai)",
+
+  "welcomeSubtitle": "A planner that only counts what you actually prove.",
+  "emailLabel": "Email address",
+  "emailHint": "you@example.com",
+  "emailInvalid": "Enter a valid email address.",
+  "sendCode": "Send code",
+  "sendingCode": "Sending…",
+  "continueWithGoogle": "Continue with Google",
+  "otpTitle": "Check your email",
+  "otpSubtitle": "We sent a verification code to {email}.",
+  "@otpSubtitle": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "otpLabel": "Verification code",
+  "otpHint": "Enter 6–8 digit code",
+  "otpInvalid": "Enter the numeric code from your email.",
+  "verifyCode": "Verify & enter",
+  "verifyingCode": "Verifying…",
+  "resendCode": "Resend code",
+  "resendIn": "Resend in {seconds}s",
+  "@resendIn": {
+    "placeholders": {
+      "seconds": {"type": "int"}
+    }
+  },
+  "changeEmail": "Use another email",
+  "authErrorGeneric": "Could not sign in. Please try again.",
+  "authErrorInvalidOtp": "Invalid or expired code. Please try again.",
+  "authErrorRateLimit": "Too many attempts. Please wait a moment.",
+  "legalAgreementPrefix": "By continuing you agree to our ",
+  "legalAnd": " and ",
+  "privacyPolicy": "Privacy Policy",
+  "termsOfService": "Terms of Service",
+
+  "onboardingTitle": "Let's set you up",
+  "onboardingSubtitle": "Takes 10 seconds. Then prove your first win.",
+  "displayNameLabel": "What should we call you?",
+  "displayNameHint": "Your name",
+  "displayNameRequired": "Please enter your name.",
+  "timezoneLabel": "Time zone",
+  "startProving": "Start proving",
+  "saving": "Saving…",
+
+  "streakDays": "{count}d streak",
+  "@streakDays": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "disciplineLabel": "Discipline",
+  "levelLabel": "Lv. {level}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {"type": "int"}
+    }
+  },
+  "xpLabel": "{xp} XP",
+  "@xpLabel": {
+    "placeholders": {
+      "xp": {"type": "int"}
+    }
+  },
+  "xpGain": "+{xp} XP",
+  "@xpGain": {
+    "placeholders": {
+      "xp": {"type": "int"}
+    }
+  },
+  "pendingBanner": "{count, plural, =1{You have 1 task waiting for proof.} other{You have {count} tasks waiting for proof.}}",
+  "@pendingBanner": {
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+  "allDoneBanner": "All tasks proven today! Nice work.",
+  "todayTasks": "Today Tasks",
+  "allAreas": "All",
+  "areaHealth": "Health",
+  "areaMind": "Mind",
+  "areaCareer": "Career",
+  "areaSocial": "Social",
+  "areaFinance": "Finance",
+
+  "proofSelf": "Self-check",
+  "proofPhoto": "Photo",
+  "proofAiPhoto": "AI Photo",
+  "proofLocation": "Location",
+  "proofCombo": "AI + Location",
+  "proofTimer": "Focus Timer",
+  "proofReflection": "Reflection",
+
+  "tierSelf": "SELF",
+  "tierVerified": "VERIFIED",
+  "tierAiVerified": "AI VERIFIED",
+  "tierGold": "GOLD PROOF",
+  "provenStamp": "PROVEN",
+
+  "proveIt": "Prove it",
+  "emptyTodayTitle": "No tasks for today",
+  "emptyTodaySubtitle": "Tap + to add something worth proving.",
+  "addFirstTask": "Add first task",
+  "loadError": "Something went wrong. Pull to retry.",
+  "retry": "Retry",
+  "cancel": "Cancel",
+  "save": "Save",
+  "delete": "Delete",
+  "archive": "Archive",
+  "edit": "Edit",
+  "done": "Done",
+  "close": "Close",
+  "confirm": "Confirm",
+  "ok": "OK",
+
+  "newTask": "New task",
+  "editTask": "Edit task",
+  "taskTitleLabel": "What will you do?",
+  "taskTitleHint": "e.g. Gym session, Read 20 pages",
+  "taskTitleRequired": "Enter a task title.",
+  "taskNotesLabel": "Notes (optional)",
+  "taskNotesHint": "Helps AI verify what counts as done",
+  "lifeAreaLabel": "Life area",
+  "proofTypeLabel": "How will you prove it?",
+  "proofMultiplier": "×{mult} XP",
+  "@proofMultiplier": {
+    "placeholders": {
+      "mult": {"type": "int"}
+    }
+  },
+  "placeLabel": "Saved place",
+  "placeRequired": "Pick a saved place for location proofs.",
+  "addPlaceShortcut": "Add a place",
+  "scheduleLabel": "Schedule",
+  "scheduleOnce": "Once",
+  "scheduleRepeat": "Repeat",
+  "pickDate": "Pick date",
+  "pickTime": "Time (optional)",
+  "clearTime": "Clear",
+  "scheduleRequired": "Select at least one day.",
+  "focusMinutesLabel": "Focus minutes",
+  "minCharsLabel": "Minimum characters",
+  "goalLabel": "Goal (optional)",
+  "noGoal": "No goal",
+  "archiveTaskConfirm": "Archive this task? Past proofs stay in your history.",
+
+  "dayMon": "M",
+  "dayTue": "T",
+  "dayWed": "W",
+  "dayThu": "T",
+  "dayFri": "F",
+  "daySat": "S",
+  "daySun": "S",
+
+  "showMe": "Show me: {title}",
+  "@showMe": {
+    "placeholders": {
+      "title": {"type": "String"}
+    }
+  },
+  "capturePhoto": "Take photo",
+  "retakePhoto": "Retake",
+  "usePhoto": "Submit proof",
+  "openCameraFallback": "Open camera",
+  "cameraUnavailable": "Camera preview unavailable. Use the button below to take a photo.",
+  "noGalleryNote": "Live camera only — no old gallery photos.",
+  "verifyingTitle": "Verifying your proof…",
+  "verifyingStep1": "Uploading securely…",
+  "verifyingStep2": "Checking uniqueness…",
+  "verifyingStep3": "Matching with task…",
+  "verifyingStep4": "Checking location…",
+  "rejectedTitle": "Not quite convincing yet",
+  "tryAgain": "Try again",
+  "markSelfChecked": "Mark as self-checked (×1)",
+  "nextTakePhoto": "Location confirmed! Next: take a photo",
+  "continueToGallery": "Back to Today",
+
+  "locChecking": "Finding your location…",
+  "locAtPlace": "You're at {place}",
+  "@locAtPlace": {
+    "placeholders": {
+      "place": {"type": "String"}
+    }
+  },
+  "locDistance": "{meters} m away",
+  "@locDistance": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locAccuracy": "GPS accuracy: ±{meters} m",
+  "@locAccuracy": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locRadius": "Target radius: {meters} m",
+  "@locRadius": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "locCheckIn": "Check in",
+  "locRefresh": "Refresh GPS",
+  "locPermissionDenied": "Location permission denied. Enable it in browser settings.",
+  "locServiceDisabled": "Location services are turned off.",
+  "locTooFar": "You're {meters} m away (must be within {radius} m).",
+  "@locTooFar": {
+    "placeholders": {
+      "meters": {"type": "int"},
+      "radius": {"type": "int"}
+    }
+  },
+  "locLowAccuracy": "GPS signal too weak (±{meters} m). Move near a window or use your phone.",
+  "@locLowAccuracy": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+
+  "timerInstruction": "Stay in this app until the timer finishes.",
+  "timerStart": "Start focus",
+  "timerGiveUp": "Cancel timer",
+  "timerLeftApp": "You left the app for too long. Timer reset — try again!",
+  "timerComplete": "Session complete! Submitting proof…",
+  "timerMinutes": "{min} min",
+  "@timerMinutes": {
+    "placeholders": {
+      "min": {"type": "int"}
+    }
+  },
+
+  "reflectionHint": "Write what you did, learned, or noticed…",
+  "reflectionCount": "{current} / {min} chars",
+  "@reflectionCount": {
+    "placeholders": {
+      "current": {"type": "int"},
+      "min": {"type": "int"}
+    }
+  },
+  "submitReflection": "Submit reflection",
+
+  "selfConfirmTitle": "Mark as self-checked?",
+  "selfConfirmBody": "Self-checked tasks earn ×1 XP and don't grow your proven streak.",
+  "selfConfirmButton": "Mark done (+10 XP)",
+
+  "errDuplicatePhoto": "This photo was already used as proof. Take a new live photo.",
+  "errNotAllowed": "This task can't be proved right now.",
+  "errAiLimit": "Daily AI verification limit reached.",
+  "errNetwork": "Network error. Your proof wasn't sent — tap retry.",
+  "errPhotoEncode": "Could not process this photo. Please try again.",
+  "errPlaceInUse": "This place is still used by a task. Edit or archive that task first.",
+
+  "galleryTitle": "Proof Gallery",
+  "emptyGalleryTitle": "No proof photos yet",
+  "emptyGallerySubtitle": "Every photo proof you submit becomes part of your timeline.",
+  "distanceTag": "{meters} m from place",
+  "@distanceTag": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+
+  "goalsTitle": "Goals",
+  "newGoal": "New goal",
+  "editGoal": "Edit goal",
+  "goalTitleLabel": "Goal title",
+  "goalTitleHint": "e.g. Workout 20 times this month",
+  "goalTargetCountLabel": "Target proven tasks (optional)",
+  "goalTargetDateLabel": "Target date (optional)",
+  "emptyGoalsTitle": "No goals yet",
+  "emptyGoalsSubtitle": "Link your daily tasks to a bigger goal.",
+  "goalProgress": "{done} / {target} proven",
+  "@goalProgress": {
+    "placeholders": {
+      "done": {"type": "int"},
+      "target": {"type": "int"}
+    }
+  },
+  "goalProvenCount": "{done} proven tasks",
+  "@goalProvenCount": {
+    "placeholders": {
+      "done": {"type": "int"}
+    }
+  },
+  "linkedTasks": "Linked tasks",
+  "noLinkedTasks": "No tasks linked to this goal yet.",
+  "archiveGoalConfirm": "Archive this goal? Tasks will remain active.",
+
+  "statsTitle": "Stats",
+  "thisMonth": "Proof Calendar",
+  "last7Days": "Last 7 Days",
+  "xpByArea": "XP by Life Area (30d)",
+  "bestStreak": "Best Streak",
+  "currentStreak": "Current Streak",
+  "freezesLeft": "Streak Freezes",
+  "totalXp": "Total XP",
+  "legendProven": "All proven",
+  "legendPartial": "Partial",
+  "legendMissed": "No proof",
+  "legendToday": "Today",
+  "noStatsYet": "Complete a task to see your chart grow.",
+
+  "placesTitle": "Saved Places",
+  "newPlace": "Add place",
+  "editPlace": "Edit place",
+  "placeNameLabel": "Place name",
+  "placeNameHint": "e.g. Gym, Library, Office",
+  "radiusLabel": "Radius: {meters} m",
+  "@radiusLabel": {
+    "placeholders": {
+      "meters": {"type": "int"}
+    }
+  },
+  "tapMapHint": "Tap the map to pin the location",
+  "useMyLocation": "Use my location",
+  "emptyPlacesTitle": "No saved places",
+  "emptyPlacesSubtitle": "Add your gym, library, or office for location proofs.",
+  "deletePlaceConfirm": "Delete this saved place?",
+
+  "profileTitle": "Profile",
+  "editName": "Display name",
+  "settings": "Settings",
+  "signOut": "Sign out",
+  "signOutConfirm": "Sign out of Proof. on this device?",
+  "deleteAccount": "Delete account & data",
+  "deleteAccountWarning": "This permanently deletes your profile, tasks, proofs, and all photos. This cannot be undone.",
+  "deleteAccountConfirm2": "Are you absolutely sure?",
+  "deleteForever": "Delete forever",
+  "accountDeleted": "Your account has been deleted.",
+  "versionLabel": "Proof. v1.0",
+
+  "privacyBody": "Last updated: December 2026\n\nProof. respects your privacy and follows Thailand's Personal Data Protection Act (PDPA).\n\n1. Data we collect\n• Account: your email address (for login codes) and display name.\n• Planner data: goals, tasks, schedules, reflections, and progress stats.\n• Proof photos: only the live photos you submit. EXIF metadata (like embedded GPS) is stripped before upload.\n• Location: only checked at the moment you tap Check in. We never track your location in the background.\n\n2. How your data is processed & stored\n• Database and private photo storage are hosted on Supabase (Singapore region).\n• For AI-verified tasks, your photo and task title are sent to Google Gemini solely to check completion. Photos are protected with private links.\n\n3. Your rights\n• You can export view your data in the app anytime.\n• You can permanently delete your account, tasks, and all photos directly in Profile → Delete account & data.\n\n4. Contact\nFor privacy requests, contact: {email}",
+  "@privacyBody": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  },
+  "termsBody": "Last updated: December 2026\n\n1. Using Proof.\nProof. is a personal life-planning tool. You agree to use it lawfully and not to upload harmful, illegal, or third-party private content.\n\n2. AI Verification\nAI verification is lenient and automated. Verdicts are best-effort and may occasionally be inaccurate; you can retry or fall back to self-check.\n\n3. Location Accuracy\nLocation check-ins depend on your device GPS and browser permissions. They are for personal accountability only.\n\n4. Account & Termination\nYou may delete your account at any time in Profile settings. We may suspend accounts that abuse the service.\n\n5. Contact\nQuestions? Contact: {email}",
+  "@termsBody": {
+    "placeholders": {
+      "email": {"type": "String"}
+    }
+  }
+}

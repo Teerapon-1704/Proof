@@ -68,6 +68,7 @@ void main() {
         'onboarded': true,
       });
       expect(p.initials, 'TS');
+      expect(Profile.fromJson({'id': 'u2', 'display_name': 'Korn'}).initials, 'KO');
       expect(p.level, 2);
       expect(p.disciplineScore, 88);
       expect(p.onboarded, true);

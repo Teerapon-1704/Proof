@@ -50,7 +50,7 @@ class Profile {
     if (name.isEmpty) return 'P';
     final parts = name.split(RegExp(r'\s+'));
     if (parts.length == 1) {
-      return parts.first.characters.take(2).toString().toUpperCase();
+      return parts.first.characters.take(2).join().toUpperCase();
     }
     return '${parts.first.characters.first}${parts.last.characters.first}'.toUpperCase();
   }

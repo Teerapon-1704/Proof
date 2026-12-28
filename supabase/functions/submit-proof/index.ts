@@ -134,7 +134,7 @@ async function verifyWithGemini(
     return { verdict: "unsure", confidence: 0, reason: fallbackReason };
   }
 
-  const model = Deno.env.get("GEMINI_MODEL") || "gemini-3.8-flash";
+  const model = Deno.env.get("GEMINI_MODEL") || "gemini-2.5-flash";
   const url =
     `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
 
@@ -155,6 +155,29 @@ async function verifyWithGemini(
   ]
     .filter(Boolean)
     .join("\n");
+
+  const generationConfig: Record<string, unknown> = {
+    responseMimeType: "application/json",
+    responseSchema: {
+      type: "OBJECT",
+      properties: {
+        verdict: {
+          type: "STRING",
+          enum: ["pass", "unsure", "fail"],
+        },
+        confidence: {
+          type: "NUMBER",
+        },
+        reason: {
+          type: "STRING",
+        },
+      },
+      required: ["verdict", "confidence", "reason"],
+    },
+  };
+  if (model.includes("2.5")) {
+    generationConfig["thinkingConfig"] = { thinkingBudget: 0 };
+  }
 
   const controller = new AbortController();
   const timeout = setTimeout(() => controller.abort(), 25000);
@@ -180,30 +203,13 @@ async function verifyWithGemini(
             ],
           },
         ],
-        generationConfig: {
-          responseMimeType: "application/json",
-          responseSchema: {
-            type: "OBJECT",
-            properties: {
-              verdict: {
-                type: "STRING",
-                enum: ["pass", "unsure", "fail"],
-              },
-              confidence: {
-                type: "NUMBER",
-              },
-              reason: {
-                type: "STRING",
-              },
-            },
-            required: ["verdict", "confidence", "reason"],
-          },
-        },
+        generationConfig,
       }),
     });
 
     if (!res.ok) {
-      console.error("Gemini API error status:", res.status);
+      const errBody = await res.text().catch(() => "");
+      console.error("Gemini API error:", model, res.status, errBody.slice(0, 300));
       return { verdict: "unsure", confidence: 0, reason: fallbackReason };
     }
 
